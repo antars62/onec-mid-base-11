@@ -11,6 +11,8 @@
   <content>Catalog.Номенклатура</content>
   <content>Catalog.НоменклатурныеГруппы</content>
   <content>Catalog.ДоговорыКонтрагентов</content>
+  <content>Catalog.КонтактныеЛица</content>
+  <content>Catalog.Должности</content>
   <content>Catalog.Организации</content>
   <parentSubsystem>Subsystem.ПокупкиИПродажи</parentSubsystem>
 </mdclass:Subsystem>
